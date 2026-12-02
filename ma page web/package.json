@@ -1,0 +1,8 @@
+{
+    "name": "ma_page_web",
+    "version": "1.0.0",
+    "keywords": ["util", "functional", "server", "client", "browser"],
+    "author": "RAPHAEL.MINS",
+    "contributors": [],
+    "dependencies": {}
+}
